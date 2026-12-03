@@ -1,0 +1,3 @@
+[workspace]
+title = "Config Notice Test"
+packages = ["greeter"]
